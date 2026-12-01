@@ -1,0 +1,451 @@
+.wrapper{
+    background: #111;
+    position: relative; // важно!
+    overflow: hidden;
+    min-height: 100vh;
+    
+}
+.ImageBg {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(180deg, rgba(17, 17, 17, 0.00) 0%, #111 70.48%),
+				url('/img/ui/media/background-img.jpg') center / cover no-repeat;
+	opacity: 0.2;
+}
+.head{
+    display: flex;
+    padding: 32px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    max-width: 1856px;
+    margin: 0 auto;
+}
+.part{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+.green{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+.greenBg{
+    display: flex;
+    padding: 8px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    background: #0f0;
+}
+.textHead{
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+}
+.btns{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.btn{
+    display: flex;
+    padding: 16px 32px;
+    align-items: center;
+    gap: 16px;
+    border: 2px solid #0F0;
+    z-index: 2;
+    &:hover{
+        cursor: pointer;
+        background: #0F0 !important;
+        .textBtn{
+            color: #111;
+        }
+        .phone{
+            color: #111;
+        }
+    }
+}
+.phone{
+    color: #0F0;
+}
+.textBtn{
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%; /* 24px */
+    color: #0F0;
+}
+.container{
+    display: flex;
+    padding: 112px 176px;
+    // max-width: 1568px;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    
+    // align-self: stretch;
+    // margin: 0 auto;
+}
+.content{
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+    // flex: 1 0 0;
+    max-width: 1568px;
+    width: 100%;
+   
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 64px;
+    flex: 1 0 0;
+}
+.block1{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    align-self: stretch;
+}
+.subBlock1{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    align-self: stretch;
+}
+.heading{
+    color: #FFF;
+    font-family: Archivo;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 100%; /* 48px */
+}
+.orange{
+    color: #F15A24;
+}
+.text{
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%; /* 28.8px */
+}
+.points{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    gap: 16px 32px;
+    align-self: stretch;
+    flex-wrap: wrap;
+}
+.point{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    .text{
+        font-size: 20px;
+    }
+}
+.line {
+    max-width: 744px;
+    width: 100%;
+    height: 1px;
+    background-image: repeating-linear-gradient(
+        to right,
+        #555,
+        #555 3px,
+        transparent 3px,
+        transparent 12px
+    );
+}
+.heading2{
+    color: #FFF;
+    font-family: Archivo;
+    font-size: 36px;
+    font-weight: 800;
+}
+.time{
+    display: flex;
+    align-items: flex-start;
+    gap: 48px;
+}
+.time1{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    .text{
+        font-size: 20px;
+    }
+}
+.timeText{
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 120%; /* 24px */
+    padding: 8px 16px;
+    background: #4D4D4D;
+}
+.line2 {
+    width: 1px;
+    height: 80px;
+    background-image: repeating-linear-gradient(
+        to bottom,
+        #555,
+        #555 3px,
+        transparent 3px,
+        transparent 12px
+    );
+}
+.address{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    .text{
+        font-size: 20px;
+    }
+}
+.btn2{
+    display: flex;
+    padding: 8px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #0F0;
+    z-index: 2;
+    .textBtn{
+        font-size: 14px;
+    }
+    &:hover{
+        cursor: pointer;
+        background: #0F0 !important;
+        .textBtn{
+            color: #111;
+        }
+        .arrow{
+            color: #111;
+        }
+    }
+}
+.arrow{
+    color: #0F0;
+}
+
+
+.image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 0 0;
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+    .btns{
+        display: none;
+    }
+  }
+
+.mainImage{
+    height: 684px;
+    align-self: stretch;
+    aspect-ratio: 62/57;
+}
+.dpfClean{
+    max-width: 744px;
+    width: 100%;
+    margin-top: -32px;
+    z-index: 2;
+}
+.mediaBtns{
+    display: none;
+}
+
+@media(max-width: 1670px){
+    .container{
+        padding: 112px;
+    }
+    .content{
+        max-width: 1440px;
+    }
+    .mainImage{
+        height: 455px;
+        aspect-ratio: 496.00/455.74;
+    }
+    .dpfClean{
+        height: 41.405px;
+        aspect-ratio: 496.00/41.41;
+    }
+}
+@media(max-width: 1440px){
+    .subBlock1{
+        .btn{
+            padding: 12px 24px;
+        }
+    }
+    .ImageBg {
+        background: linear-gradient(180deg, rgba(17, 17, 17, 0.00) 0%, #111 55%),
+                    url('/img/ui/media/background-img.jpg') center / cover no-repeat;
+    }
+    .btn{
+        padding: 12px 24px;
+        .textBtn{
+            font-size: 16px;
+        }
+    }
+}
+@media(max-width: 1360px){
+    .greenLogo{
+        width: 179px;
+        height: 12px;
+        aspect-ratio: 179/12;
+    }
+}
+@media(max-width: 1230px){
+    .width{
+        width: 100%;
+      }
+    .proSvg{
+        width: 125px;
+        height: 24px;
+        aspect-ratio: 125/24;
+    }
+    .textHead{
+        font-size: 14px;
+    }
+
+    .content{
+        flex-direction: column-reverse;
+    }
+    .image {
+        min-height: 480px;
+        align-self: center;
+      }
+     
+}
+@media(max-width: 1080px){
+    .container{
+        padding: 64px;
+    }
+    .part{
+        justify-content: space-between;
+        width: 100%;
+    }
+    .head{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        .btns{
+            display: none
+        }
+    }
+    .mediaBtns{
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        justify-content: center;
+        width: 100%;
+        .btn{
+          justify-content: center;
+          width: 100%;
+        }
+    }
+}
+@media(max-width: 650px){
+    .green{
+        align-items: center;
+        text-align: center;
+    }
+    .part{
+        flex-direction: column;
+        gap: 16px;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+    .mainImage{
+        height: 400px;
+    }
+    .image{
+        min-height: 415px;
+    }
+    .heading, .heading2{
+        font-size: 32px;
+    }
+    .text{
+        font-size: 20px;
+    }
+    .point .text, .time .text, .address .text, .timeText, .textBtn{
+        font-size: 16px;
+    }
+    .line2{
+        max-width: 744px;
+        width: 100%;
+        height: 1px;
+        background-image: repeating-linear-gradient(
+            to right,
+            #555,
+            #555 3px,
+            transparent 3px,
+            transparent 12px
+    );
+    }
+    .time{
+        flex-direction: column;
+        width: 100%;
+        gap: 16px;
+    }
+    .btns{
+        flex-direction: column;
+        width: 100%;
+        .btn{
+            justify-content: center;
+            width: 100%;
+        }
+    }
+    .info{
+        gap: 32px;
+    }
+    .block1{
+        gap: 24px;
+    }
+    .point{
+        gap: 12px;
+    }
+    .points{
+        gap: 12px 24px;
+    }
+}
+@media(max-width: 560px){
+    .image{
+        min-height: 300px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin: 0 auto;
+    }
+    .dpfClean{
+        height: 27.297px;
+        aspect-ratio: 327/27;
+        margin-top: -32px;
+    }
+    .mainImage{
+        max-height: 300.461px;
+        
+    }
+    .container{
+        padding: 48px 24px 64px 24px;
+    } 
+}
